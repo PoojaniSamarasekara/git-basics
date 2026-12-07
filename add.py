@@ -1,10 +1,9 @@
-def add_numbers(a, b):
-    """Returns the sum of two numbers"""
+def add(a, b):
     return a + b
 
-def subtract_numbers(a, b):
-    """Returns the difference of two numbers"""
-    return a - b
+# New multiplication function
+def multiply(a, b):
+    return a * b
 
-print("Sum:", add_numbers(5, 3))
-print("Difference:", subtract_numbers(5, 3))
+print("Addition:", add(10, 5))
+print("Multiplication:", multiply(10, 5))
